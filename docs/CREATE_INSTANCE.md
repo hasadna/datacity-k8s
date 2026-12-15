@@ -6,6 +6,11 @@ Instance values are stored in this repository under `instances/INSTANCE_NAME/val
 
 You can copy values from another instances and modify as needed
 
+Keep public registration disabled with both `authCreate_user_via_web: "false"` and
+`authCreate_user_via_api: "false"`. Keep the quotes. The pinned chart treats a YAML
+boolean `false` as empty and defaults web signup to `true`.
+See [registration checks and account cleanup](USER_CLEANUP.md).
+
 Commit the new instance values
 
 ## Deploy hasadna-iac Terraform

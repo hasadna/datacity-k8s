@@ -2,6 +2,10 @@
 
 Followin are commands which should be run on the relevant instance's CKAN pod, most operations should run via the relevant Jenkins job
 
+## User registration and spam
+
+See [disabling public signup and removing confirmed spam accounts](USER_CLEANUP.md).
+
 ## Set user password
 
 ```
